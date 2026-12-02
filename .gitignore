@@ -1,0 +1,116 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.envdir/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+.envrc
+*.local.*
+local.settings.json
+.secrets/
+secrets/
+*.secret
+*.credentials
+credentials.json
+credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Downloaded models and model caches
+models/
+model_cache/
+model-cache/
+hf_cache/
+huggingface_cache/
+.cache/huggingface/
+.cache/torch/
+.cache/transformers/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Qdrant local data, vector stores, embeddings, and generated indexes
+qdrant_storage/
+qdrant_data/
+.qdrant/
+vector_store/
+vector_stores/
+vector_db/
+chroma/
+data/qdrant/
+data/vector_store/
+data/embeddings/
+data/indexes/
+indexes/
+vector_indexes/
+embeddings_cache/
+*.faiss
+*.hnsw
+*.index
+*.npy
+*.npz
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary PDF processing output
+tmp/
+temp/
+pdf_tmp/
+pdf_temp/
+pdf_processing_tmp/
+data/tmp/
+data/temp/
+*.pdf.tmp
+*.pdf.part
+*.ocr.txt
+
+# Logs and generated build/package artifacts
+logs/
+*.log
+build/
+dist/
+*.egg-info/
+
+# Test and tool output
+.cache/
+coverage.xml
+test-results/
+playwright-report/
+
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Local IDE configuration
+.idea/
+.vscode/
+*.code-workspace
